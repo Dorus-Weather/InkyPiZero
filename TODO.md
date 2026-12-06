@@ -1,10 +1,6 @@
 # pi_weather_display - known issues & ideas
 
-- **InkyPiZero**: weather-only e-ink display on a Raspberry Pi with a Pimoroni Inky Impression panel, drawn with Pillow: current weather, hourly chart, forecast, air quality and pollen.
-- Status (2026-11-24): built; Nov batch (docs/changes.md 58-63) merged to main and running on the Pi.
-- Open: half-cloudy icon choice; tiny mm decimal at 10+ days; hourly icon timezone bug for non-local locations.
-- Next: measure refreshes/day on the Pi (baseline 66 / 48h).
-- Details: README.md, docs/settings.md.
+Claude's capture list. Status and next steps live in NOTES.md.
 
 Running list of things found during development/testing that aren't fixed yet.
 Add to this whenever something rough turns up; check items off (don't delete
