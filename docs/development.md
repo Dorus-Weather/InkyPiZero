@@ -10,7 +10,7 @@ Works on **Windows**, **macOS**, and **Linux**.
 
 ```bash
 # 1. Clone and set up a virtual environment
-git clone git@github.com:DorusvdLinden/InkyPiZero.git
+git clone git@github.com:Dorus-Weather/InkyPiZero.git
 cd InkyPiZero
 python3 -m venv venv
 source venv/bin/activate          # Windows: venv\Scripts\activate
