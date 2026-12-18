@@ -45,7 +45,7 @@
     ```
 6. Clone the repository and run the installer:
     ```bash
-    git clone https://github.com/DorusvdLinden/InkyPiZero.git
+    git clone https://github.com/Dorus-Weather/InkyPiZero.git
     cd InkyPiZero
     sudo bash install/install.sh
     ```

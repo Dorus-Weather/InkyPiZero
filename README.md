@@ -69,7 +69,7 @@ upstream project this was forked from).
    [installation.md](./docs/installation.md) for detailed steps.
 2. Clone the repository and run the installer:
     ```bash
-    git clone git@github.com:DorusvdLinden/InkyPiZero.git
+    git clone git@github.com:Dorus-Weather/InkyPiZero.git
     cd InkyPiZero
     sudo bash install/install.sh
     ```
